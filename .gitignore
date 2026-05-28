@@ -54,7 +54,7 @@ build/
 # Environment
 .env
 .env.local
-application.example.properties
+src/main/resources/application-dev.properties
 
 # Logs
 *.log
@@ -65,4 +65,4 @@ Thumbs.db
 .gitkeep
 
 # Directory
-images/
+tmp/images/
